@@ -1,0 +1,6 @@
+{
+  "name": "ProCut Studio",
+  "description": "Professional Android video editing studio with multi-track timeline, voice changer, music production, photo studio, AI creator tools, and Media3 hardware export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
